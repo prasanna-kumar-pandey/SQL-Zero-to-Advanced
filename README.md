@@ -1,5 +1,3 @@
-![SQL course banner](images/banner.png)
-
 # 🗄️ SQL: Zero to Advanced (Day-wise)
 
 A complete **day-by-day SQL course**. You start with "what is a database?", then learn to query data with `SELECT`, create and change tables, filter, join and combine data, use string, number, date and NULL functions, `CASE`, aggregate and **window functions**, subqueries, **CTEs**, views, temporary tables, **stored procedures** and **triggers**, **indexes**, partitions and performance tuning, and how to use **AI tools** to write and check SQL.
@@ -48,8 +46,6 @@ Every query was executed automatically against ShopDB (translated from T-SQL and
 
 ## 🎯 Phases
 
-![How the days are spread across topics](images/roadmap.png)
-
 | Phase | What you learn |
 |-------|----------------|
 | **Introduction** | What SQL and databases are, types of databases, SQL command groups, installing SQL Server and SSMS, the ShopDB data model |
@@ -69,7 +65,7 @@ Every query was executed automatically against ShopDB (translated from T-SQL and
 
 **Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
 
-Also by the author: [Python-Zero-to-Ultra-Advanced](https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced)
+Also by the author: [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced)
 
 If this course helps you, please ⭐ star the repo and share it!
 
