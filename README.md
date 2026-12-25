@@ -1,3 +1,5 @@
+![SQL course cover: 107 strands joining two tables](images/cover.png)
+
 # 🗄️ SQL: Zero to Advanced (Day-wise)
 
 A complete **day-by-day SQL course**. You start with "what is a database?", then learn to query data with `SELECT`, create and change tables, filter, join and combine data, use string, number, date and NULL functions, `CASE`, aggregate and **window functions**, subqueries, **CTEs**, views, temporary tables, **stored procedures** and **triggers**, **indexes**, partitions and performance tuning, and how to use **AI tools** to write and check SQL.
@@ -63,9 +65,9 @@ Every query was executed automatically against ShopDB (translated from T-SQL and
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
+**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
-Also by the author: [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced)
+More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it!
 
