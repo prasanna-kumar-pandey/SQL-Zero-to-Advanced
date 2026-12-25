@@ -18,7 +18,7 @@ Every day folder has:
 1. Install **SQL Server Express** (free) and **SQL Server Management Studio (SSMS)** or **Azure Data Studio**.
 2. Download this course:
    ```bash
-   git clone https://github.com/prasanna6110/SQL-Zero-to-Advanced.git
+   git clone https://github.com/prasanna-kumar-pandey/SQL-Zero-to-Advanced.git
    ```
 3. Open **[`datasets/ShopDB_sqlserver.sql`](datasets/ShopDB_sqlserver.sql)** in SSMS and press **Execute**. It creates the practice database **ShopDB** with 5 tables.
 4. Start at **[Day 001](Day-001-What-is-SQL-and-Why-Learn-It/README.md)**.
@@ -65,9 +65,9 @@ Every query was executed automatically against ShopDB (translated from T-SQL and
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
-More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
+More from me: [Python](https://github.com/prasanna-kumar-pandey/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna-kumar-pandey/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna-kumar-pandey/MATLAB-Zero-to-Advanced) · [C](https://github.com/prasanna-kumar-pandey/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna-kumar-pandey/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna-kumar-pandey/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna-kumar-pandey/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna-kumar-pandey/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it!
 
@@ -266,4 +266,4 @@ _Topics every SQL developer meets at work and in interviews: ROLLUP, CUBE and GR
 
 ---
 
-Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna6110](https://github.com/prasanna6110)
+Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey)
