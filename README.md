@@ -1,3 +1,5 @@
+![SQL course banner](images/banner.png)
+
 # 🗄️ SQL: Zero to Advanced (Day-wise)
 
 A complete **day-by-day SQL course**. You start with "what is a database?", then learn to query data with `SELECT`, create and change tables, filter, join and combine data, use string, number, date and NULL functions, `CASE`, aggregate and **window functions**, subqueries, **CTEs**, views, temporary tables, **stored procedures** and **triggers**, **indexes**, partitions and performance tuning, and how to use **AI tools** to write and check SQL.
@@ -45,6 +47,8 @@ The data is small on purpose: you can check every answer by eye. It also contain
 Every query was executed automatically against ShopDB (translated from T-SQL and run on an embedded SQL engine) to make sure it works. Files with features that only exist in SQL Server, such as stored procedures, triggers, index options and partitions, carry the note `[SQL Server only]` at the top and were syntax-checked.
 
 ## 🎯 Phases
+
+![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
