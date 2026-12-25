@@ -1,0 +1,11 @@
+CustomerID,FirstName,LastName,City,Country,Score,JoinDate
+1,Aarav,Sharma,Delhi,India,820,2023-01-15
+2,Priya,Verma,Mumbai,India,640,2023-03-02
+3,John,Miller,New York,USA,900,2023-02-20
+4,Sara,,London,UK,450,2023-06-11
+5,Rahul,Gupta,Pune,India,,2023-07-08
+6,Emma,Schulz,Berlin,Germany,710,2023-09-19
+7,Neha,Singh,Delhi,India,380,2024-01-05
+8,Liam,Brown,Chicago,USA,560,2024-02-14
+9,Kavya,Iyer,Chennai,India,990,2024-03-30
+10,Lukas,Weber,Munich,Germany,,2024-05-22

@@ -1,0 +1,11 @@
+# SQL Server / editors
+*.bak
+*.mdf
+*.ldf
+*.log
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
